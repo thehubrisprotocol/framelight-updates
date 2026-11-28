@@ -3,6 +3,16 @@
     <channel>
         <title>Framelight</title>
         <item>
+            <title>1.8.1</title>
+            <pubDate>Sat, 28 Nov 2026 14:38:22 -0500</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- **Memory & Efficiency Overhaul:** Eliminated multiple retain cycles (`CaptureItem ↔ AnnotationDocument`, `EditorVM ↔ UndoManager`, `ImageCombinerWindowController` close delegate, and `AnnotateWindowController` shortcut hint closure) so closed Annotate, Studio Video, History, Settings, and Combiner windows release 100% of their RAM immediately.
+- **Drastically Lower Idle Footprint:** Removed eager startup loading of Apple Vision's OCR Neural Engine models (loaded lazily on first OCR use instead), bounded thumbnail/wallpaper/recently-closed image caches, and cleared `ScreenRecorder` pixel buffers on stop — cutting idle RAM by ~70%.]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/framelight-updates/main/Framelight-1.8.1-15.dmg" length="6843513" type="application/octet-stream" sparkle:edSignature="xrAI0SLavsMmhMpAn23ED7C1I9BpMgHCMn0qudT+cb40CypOpQGplzY8xWylmZ88e2gcBaBIT3/IMy0MfxRmDQ=="/>
+        </item>
+        <item>
             <title>1.8.0</title>
             <pubDate>Sat, 28 Nov 2026 10:45:19 -0500</pubDate>
             <sparkle:version>14</sparkle:version>
