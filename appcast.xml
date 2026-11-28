@@ -1,0 +1,101 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Framelight</title>
+        <item>
+            <title>1.4.1</title>
+            <pubDate>Sun, 27 Sep 2026 20:06:58 -0400</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- **Recording controls** no longer cut off Stop when the camera is on, and the pill widens for recordings over an hour.
+- **Studio Mode by default:** ↩ follows your default, Record Video always makes a standard recording, and Record in Studio Mode always makes a Studio one.
+- **Annotate:** selecting an annotation shows its own colour, size and style. The floating bar appears only with the Select tool, so it never gets in the way of the next stroke. The counter's "Start at" number updates as you change it, and large zoomed canvases redraw faster.
+- **Studio:** the settings rail scrolls when a project has many pages, the audio waveform lines up exactly with the timeline, and playback near the end of a zoomed timeline no longer redraws constantly.
+- **Capture bar:** in Window mode the Capture button is off, because that mode captures the window you click.
+- **Quick Access:** the action bar fits the Small overlay size, and Pin is back once a capture is shared.
+- **Settings search** jumps to the first matching page, and searching a page name no longer hides the Shortcuts options.
+- Editor windows open and resize correctly on small displays.]]></description>
+            <enclosure url="https://gitlab.com/worlddance/framelight-updates/-/raw/main/Framelight-1.4.1-9.dmg" length="6132569" type="application/octet-stream" sparkle:edSignature="2MUxcl8aIdIUn55nUwZ08sbKO+xVccWPoMl+nvxpU1WkTztdlfrO/tLstkj8M0F96C0KuFRRfXiHoyrZcDKhAQ=="/>
+        </item>
+        <item>
+            <title>1.4.0</title>
+            <pubDate>Sun, 27 Sep 2026 12:50:22 -0400</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- **A new look: Quiet Glass.** Calmer surfaces, one accent colour (indigo, blue, violet or orange in Settings ▸ General) and amber for anything live, like recording and the playhead.
+- **Capture bar.** Labelled modes with their shortcut letters, monospaced size fields and a Capture button. Choose Glass, Light or Dark in Settings ▸ General.
+- **Recording controls.** A compact pill with the timer, a live microphone level, a camera show/hide button, pause, restart, discard and Stop. The recording frame is amber.
+- **Quick Access.** Hover a capture for one frosted action bar: Copy, Save, Annotate, Pin and Upload (Copy link, Open, Annotate and Delete once it's shared).
+- **Annotate, rebuilt.** The tools sit in one row in the title bar with their shortcut letters showing. A panel on the right holds colour, thickness and style for the current tool. Background, Resize, Rotate and flip, and Add screenshot live below it. A small bar floats over whatever you select to change its colour or size, duplicate it or delete it. The canvas has a faint dot grid, and G opens the background.
+- **Studio.** Labelled icons on the left and an aspect-ratio menu in the header. The timeline toolbar holds Cut, Split, Add zoom, playback and timeline zoom with Fit. Lanes are labelled, the playhead shows its timecode, and a new audio lane shows the recording's waveform.
+- **Settings.** A searchable sidebar with simple line icons, a title and summary on every page, and descriptions under the options.
+- **Recording options:** Record GIF has its GIF badge, Record in Studio Mode is its own one-click action, and the audio, camera, click and keystroke toggles show on and off at a glance.]]></description>
+            <enclosure url="https://gitlab.com/worlddance/framelight-updates/-/raw/main/Framelight-1.4.0-8.dmg" length="6121728" type="application/octet-stream" sparkle:edSignature="8OVYfQ85ktZaN0QxvrG7m65Er/QxiZuxqQc+lZ4wAB2z/GQKa1Qldm2zwph6HCCRY6uT/E0FeUY7ZdsPxxQDAw=="/>
+        </item>
+        <item>
+            <title>1.3.1</title>
+            <pubDate>Sat, 26 Sep 2026 22:27:43 -0400</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- **Problem reports.** Framelight keeps the crash and hang reports macOS provides on your Mac (Settings ▸ About ▸ Problem Reports). Nothing is sent automatically.
+- **Report a Problem…** opens a new issue already filled in with your Framelight and macOS versions, ready for you to describe what happened.]]></description>
+            <enclosure url="https://gitlab.com/worlddance/framelight-updates/-/raw/main/Framelight-1.3.1-7.dmg" length="5773221" type="application/octet-stream" sparkle:edSignature="yTcmNG8JHNqyZTFDaa94UBNkJsDH5nTJwfWot/We7n3Dwu9z/IU4JILFv3jhtPlBvQiex9gVjXS48qQ9YJ3+Aw=="/>
+        </item>
+        <item>
+            <title>1.3.0</title>
+            <pubDate>Sat, 26 Sep 2026 21:58:16 -0400</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- **Download page.** Framelight has a home at worlddance.gitlab.io/framelight-updates with the latest version, what's new and install steps.
+- **New installer.** The disk image opens to a designed window: drag Framelight onto Applications.
+- **Move to Applications.** Opened from the disk image or Downloads, Framelight offers to move itself to Applications, where it can update itself and keep your permissions.
+- **Help menu** with the website, what's new, Report a Problem and Check for Updates, also in Settings ▸ About.]]></description>
+            <enclosure url="https://gitlab.com/worlddance/framelight-updates/-/raw/main/Framelight-1.3.0-6.dmg" length="5750176" type="application/octet-stream" sparkle:edSignature="AE9rVs+5+i+09F/KJZtI7rbv0XB8P90r1MeUwAQ0T4yavF5HTpt+tvQXQLKURcgJK85kOiNsyMnw7PG4gzJwCg=="/>
+        </item>
+        <item>
+            <title>1.2.2</title>
+            <pubDate>Sat, 26 Sep 2026 21:10:45 -0400</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- **Capture Text (OCR)** now shows a result card next to your selection: a preview of the text, the word count, Copy, Show All (full text you can edit) and Open Link. A "Reading text…" card appears right away, and the text model loads in the background after launch so the first capture is quick.]]></description>
+            <enclosure url="https://gitlab.com/worlddance/framelight-updates/-/raw/main/Framelight-1.2.2-5.dmg" length="4687115" type="application/octet-stream" sparkle:edSignature="DqgaKZJyyrTCXogDeqHd2YPp7z3uTipMMCg8cH6v9OOb18lt3hu8OEJCBUAEkoq5yErG/GlNTGt0rbVe8ke4Cw=="/>
+        </item>
+        <item>
+            <title>1.2.1</title>
+            <pubDate>Sat, 26 Sep 2026 20:53:10 -0400</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- **Screen Recording setup:** the welcome window now has a Quit & Reopen button (macOS only applies the permission after a restart) and explains how to fix a switch that is on but belongs to an older copy.]]></description>
+            <enclosure url="https://gitlab.com/worlddance/framelight-updates/-/raw/main/Framelight-1.2.1-4.dmg" length="4613994" type="application/octet-stream" sparkle:edSignature="FVfIHmMtSfmjzL/EgIiDHmxr/g71JH1nguOUrVAKbBrlYfgyCW3hVXNu1cD+Ufhb7PPoPpeWnQP7B2ocZg/BCQ=="/>
+        </item>
+        <item>
+            <title>1.2.0</title>
+            <pubDate>Sat, 26 Sep 2026 20:08:34 -0400</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[]]></description>
+            <enclosure url="https://gitlab.com/worlddance/framelight-updates/-/raw/main/Framelight-1.2.0-3.dmg" length="4611608" type="application/octet-stream" sparkle:edSignature="TozcVfbA9+Rc1GPbLLQ36ik51J+RZWW7wF41RnFQHeAIX/Iv8BoIYZw1lUmahLeXWUTHHHXXFLjkr89U6GURDA=="/>
+        </item>
+        <item>
+            <title>1.1.0</title>
+            <pubDate>Sat, 26 Sep 2026 19:58:34 -0400</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- **Automatic updates.** Framelight checks for new versions once a day (Settings ▸ About), shows what's new and installs verified updates with one click.
+- **Sharing.** Uploads keep the overlay open with Copy link, Delete from cloud and Open; optional branded share page with your logo.
+- **Automatic transcripts** for recordings in the video editor, with SRT and WebVTT export.
+- **All-In-One (⌘⇧5):** the mode buttons keep working after you resize or move the selection.
+- **Quick Access Overlay:** Copy and Save work, round buttons with tooltips, drag the thumbnail into any app.
+- Many fixes from a full review: scrolling capture, recordings on static screens, Studio undo, annotation undo, uploads to new S3 buckets.]]></description>
+            <enclosure url="https://gitlab.com/worlddance/framelight-updates/-/raw/main/Framelight-1.1.0-2.dmg" length="4610320" type="application/octet-stream" sparkle:edSignature="d9DHq77wpuQuIKfQe57OwcerBz4d/MtmF0+Y9m9ddpHn3ObCu2z/bfIOxad5PnNj+/zk48aknIx/sjuZggd2Bw=="/>
+        </item>
+    </channel>
+</rss>
