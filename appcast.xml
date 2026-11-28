@@ -3,6 +3,21 @@
     <channel>
         <title>Framelight</title>
         <item>
+            <title>1.5.0</title>
+            <pubDate>Sat, 28 Nov 2026 07:29:12 -0500</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- **Quick Save Destinations & Cloud Folders:** Auto-detected **Desktop**, **iCloud Drive**, **Google Drive**, and **Dropbox** plus user-pinned favorite folders available as 1-click **Save to ▸** targets in Quick Access Overlay, Annotate, Pinned Screenshots, and Settings ▸ General.
+- **Smart PII Auto-Redaction (Annotate):** One-click on-device detection and redaction of emails, API keys/tokens (OpenAI, GitHub, AWS, Slack, Google, JWTs), Luhn-verified payment cards, SSNs, phone numbers and IPv4 addresses right from the Redact inspector or More menu.
+- **New Annotate tools & polish:** **Callout** (`Q`) speech bubbles with draggable pointer tails and inline text editing, **Magnifier Loupe** (`M`) with 1.5×–4.0× zoom, **dark-mode-aware Smart Highlighter**, **magnetic snap guides**, **multi-select Align & Distribute**, **per-tool remembered styles**, **live text formatting while typing**, **custom font family + alignment**, **non-destructive 90° rotate & H/V flip**, **Excel-style counter letters** (`AA`, `AB`…), **marquee drag-box multi-select**, **dynamic cursors**, selectable/resizable/deletable combined image layers, **9-point background alignment**, in-place `⌘S` for `.framelight` projects, and embedded custom background images.
+- **Studio Mode & Recording engine:** True **60 fps** GPU-composited Studio output with zero-reload live preview sliders, **transcript-driven video cutting** (cut/restore spoken lines directly from the transcript), **full Studio undo/redo**, **timeline snap-to-playhead & click markers**, **Motion Blur** (`Off` / `Medium` / `High`), **click-on-stage manual zoom targeting**, **clip-edge drag-to-trim handles**, **burned-in subtitle captions**, **HEVC (H.265)** export with cancellation, **GIF size estimate + Slack/Discord <10 MB preset**, **>100%–200% soft-limited audio boost**, **live microphone meter** on the recording setup card, **muted-mic detection warning**, **merged audio tracks** in Standard Mode, crash-safe fragmented MP4 recording, and true chained zoom-to-zoom transitions.
+- **Quick Access, Pins & Capture:** Hover **Copy Text (OCR)** button & **Saved** indicator on Quick Access Overlay, **floating hover toolbar & opacity HUD** on Pinned Screenshots, instant wallpaper-overlay **Desktop Icons & Widgets hiding** (no Finder restart), incremental off-main-thread **Scrolling Capture** with sticky header/footer and bounce handling, pre-drag **arrow-key cursor nudging**, `Tab` display cycling, non-destructive editable window backgrounds & presets, and native **Display P3** color preservation.
+- **Menu Bar, History, Cloud & Automation:** **Recent Captures** submenu with thumbnails in the menu bar; **Export / Import Settings & Presets** backup; **Search**, **Space Quick Look**, and **drag-out** in History; **S3 SigV4 presigned expiring links** (1 h / 24 h / 7 d) and **Test Connection** in Settings ▸ Cloud; native macOS **Shortcuts / AppIntents** integration.
+- **Security & Stability:** Hardened Updater code-signature and HTTPS verification + safe rollback, Keychain storage for custom upload headers, strict HTML/CSS sanitization on share pages, on-device-only speech transcription, O(1)-RAM streaming GIF encoder, and comprehensive unit test suite.]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/framelight-updates/main/Framelight-1.5.0-10.dmg" length="6222426" type="application/octet-stream" sparkle:edSignature="eCQsiBJaswMfO461f9FPViG5+meQYj3ssm8yu4p/G5cavzMcRHdOwF2IT+fuqyry730nMoAqpa9oEJtcQQOUAg=="/>
+        </item>
+        <item>
             <title>1.4.1</title>
             <pubDate>Sun, 27 Sep 2026 20:06:58 -0400</pubDate>
             <sparkle:version>9</sparkle:version>
