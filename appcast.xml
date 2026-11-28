@@ -3,6 +3,20 @@
     <channel>
         <title>Framelight</title>
         <item>
+            <title>1.6.0</title>
+            <pubDate>Sat, 28 Nov 2026 07:50:45 -0500</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- **OCR Full-Text Search & Favorites in History:** Screenshots are automatically indexed on-device so searching History finds words *inside* your captures, not just file names. Star important captures into **Favorites** to protect them from automatic retention cleanup.
+- **Content-Aware Erase (`D`) in Annotate:** Cleanly remove unwanted badges, notifications, or typos with automatic boundary-matched background patching alongside Blur, Pixelate, Secure Blur, and Black Out.
+- **Browser & macOS Window Mockup Frames:** Wrap any screenshot in an authentic **macOS Light**, **macOS Dark**, or **Browser Bar** frame (with traffic lights and custom title/URL) directly in the Background sidebar.
+- **Studio Mode "Remove Silences" & Speed-Up Segments:** One-click **Remove Silences** automatically detects and cuts long pauses (>0.85 s) from your audio waveform, and **1.5× / 2× / 3× / 4× Speed-Up** segments accelerate boring loading or typing stretches in both preview and export.
+- **Live On-Screen Drawing While Recording:** Toggle the pencil button in the recording pill to sketch smooth, auto-fading highlights directly over the screen in both Standard and Studio Mode (right-click clears).
+- **Developer Sharing Shortcuts:** **Copy Markdown Link** (`![alt](url)`) after Cloud uploads and **Copy as Base64 Data URI** from Quick Access Overlay, Annotate, and History.]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/framelight-updates/main/Framelight-1.6.0-11.dmg" length="6315136" type="application/octet-stream" sparkle:edSignature="9wqx72TgeCfoGFNvEQxF0FQUdwpwYFIH9EBg/WfhCqRdUvPf7+GNzRq4J1chTIRkbHzcKVa6HKNatcpIrJrZCA=="/>
+        </item>
+        <item>
             <title>1.5.0</title>
             <pubDate>Sat, 28 Nov 2026 07:29:12 -0500</pubDate>
             <sparkle:version>10</sparkle:version>
