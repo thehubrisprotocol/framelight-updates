@@ -3,6 +3,20 @@
     <channel>
         <title>Framelight</title>
         <item>
+            <title>1.7.0</title>
+            <pubDate>Sat, 28 Nov 2026 09:29:34 -0500</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- **On-Screen Pixel Ruler & Distance Measurement:** Launch from the menu bar, global shortcut, or `framelight://pixel-ruler` to automatically detect UI element edges & spacing (`W × H px` or `pt`), drag-measure arbitrary distances (hold `⇧` to snap), pin multiple callouts, copy dimensions (`C`), or open the measured screen directly in Annotate (`↩`).
+- **Global Color Eyedropper:** Sample any pixel across all displays with a magnified `11×11` pixel loupe, arrow-key 1 px nudging, and instant `HEX`, `RGB`, `HSL`, and `SwiftUI Color` copy (`Tab` to cycle formats).
+- **Enhanced QR & Barcode Scanner:** Dedicated **Scan QR / Barcode** mode (`framelight://scan-qr`) plus rich payload cards in OCR for `URL`, `Wi-Fi` (1-click copy password), `mailto:`, `tel:`, and multi-symbology barcodes (`QR`, `EAN-13`, `Code 128`, `PDF417`, `DataMatrix`).
+- **Native WebP Export, Quality Slider & Live File-Size Preview:** Export screenshots as `.webp` alongside `PNG`, `JPG`, `HEIC`, and `TIFF` with real-time encoded file-size previews in **Annotate ▸ Export with Format & Quality…**, **Save As…**, and **Settings ▸ Screenshots**.
+- **Studio Webcam Background Cutout & Split-Screen Vertical Layouts:** Remove your webcam background on-device with Apple Vision person segmentation (`VNGeneratePersonSegmentationRequest`), and switch Studio camera layouts between **PiP**, **Stacked Vertical** (with 1-click `9:16` Reels/Shorts framing), and **Side by Side**.
+- **Interactive Share Pages with Clickable Chapters & Synced Transcript:** Shared S3/R2 video pages now auto-generate clickable chapters from your Studio transcript, highlight the active line as the video plays, and include live transcript search, auto-scroll, copy transcript, and playback speed controls (`1×`–`2×`).]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/framelight-updates/main/Framelight-1.7.0-13.dmg" length="6622652" type="application/octet-stream" sparkle:edSignature="zvo8Po8hcN5WK/DmrpDvMIpqjfM+10TcntXXfqXJnwAgyYt6k53oXx6b9khyhYOAsNskpCjXWV3DW05ZvJctAQ=="/>
+        </item>
+        <item>
             <title>1.6.1</title>
             <pubDate>Sat, 28 Nov 2026 08:34:36 -0500</pubDate>
             <sparkle:version>12</sparkle:version>
