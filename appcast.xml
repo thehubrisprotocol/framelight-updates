@@ -3,6 +3,20 @@
     <channel>
         <title>Framelight</title>
         <item>
+            <title>1.6.1</title>
+            <pubDate>Sat, 28 Nov 2026 08:34:36 -0500</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- **Liquid Glass & Specular Chrome:** Upgraded floating panels, capsules, cards, and Studio controls with top-to-bottom specular rim lighting, deeper ambient shadows, and vertical luminance sheens across macOS 14–26.
+- **New Accent Themes:** Added **Emerald** and **Rose** accent colors alongside Indigo, Blue, Violet, and Orange in Settings ▸ General.
+- **Modernized Capture History:** Added a **Gallery Grid / Filmstrip** layout toggle, sliding spring-animated filter bar, floating **Liquid Glass bottom action dock**, OCR-indexed badges, and subtle hover lift.
+- **Annotate Toolbar & Save-to-Folder:** Added a split **Save + Save-to-Folder (`⌄`)** primary button directly in the Annotate header and a refined bordered Tool Island with smooth spring selection.
+- **Live Recording Pill, Countdown & HUDs:** Upgraded the recording controls pill to Liquid Glass with a pulsing amber live indicator, green audio level meter, and accent-highlighted Live Draw toggle; added an animated radial countdown ring, semantic colored pill toasts, and Liquid Glass OCR result sheets.
+- **Refined Settings UI:** Added macOS-native tinted squircle page headers, hover highlights, and accent-tinted active sidebar rows.]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/framelight-updates/main/Framelight-1.6.1-12.dmg" length="6385560" type="application/octet-stream" sparkle:edSignature="r078/bEtYWD/gguzBep0vAZck1T7/60MuWh9G2N1VMLaL3VwGx5RDZys+UyqZn7nGZaSMFJWin4AUhh1EEMXCw=="/>
+        </item>
+        <item>
             <title>1.6.0</title>
             <pubDate>Sat, 28 Nov 2026 07:50:45 -0500</pubDate>
             <sparkle:version>11</sparkle:version>
