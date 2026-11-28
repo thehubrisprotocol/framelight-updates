@@ -3,6 +3,21 @@
     <channel>
         <title>Framelight</title>
         <item>
+            <title>1.8.0</title>
+            <pubDate>Sat, 28 Nov 2026 10:45:19 -0500</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- **Studio Glass Loupe Lens & Camera Polish:** Switch any Studio zoom segment between **Full Frame** and **Glass Loupe** (a circular specular magnifying lens that tracks clicks without zooming the full viewport), plus webcam **Color Looks** (`Natural`, `Studio Warm`, `Crisp Cool`, `Cinema`, `Mono`), **Exposure & Warmth** sliders, and **Auto-Hide Camera during silence**.
+- **Before / After & Grid Image Combiner:** Combine 2–4 captures into balanced **Side by Side**, **Stacked**, **2×2 Grid**, or **Before / After Split** comparison cards with customizable badges, divider position, and backgrounds — launchable from History multi-select, the Menu Bar, Shortcuts, or `framelight://combine-screenshots`.
+- **3D Perspective Tilt & Device Mockups:** Add subtle **3D Tilt X / Y** perspective with directional depth shadows and vector **MacBook**, **iPhone** (Dynamic Island), and **iPad** device frames right inside Annotate ▸ Background.
+- **In-Canvas Eyedropper (`I`):** Sample exact Retina pixels directly inside Annotate (even zoomed in) with a live swatch reticle + HEX pill and automatic custom color saving.
+- **History Multi-Select, Custom Tags & Multi-Image PDF Export:** Multi-select captures (`Select` mode, `⌘`-click, or `⇧`-click) to batch **Combine**, **Export as Multi-Page PDF**, **Tag** (`#Bugs`, `#Docs`, `#Design`, custom tags), or delete, with clickable tag filter pills and tag search.
+- **Multi-Window Capture (`⇧`-Click):** Hold `⇧` in Capture Window mode to pick multiple windows (with numbered selection badges) and press `↩` to capture them cleanly together without desktop clutter behind them.
+- **AppIntents & Apple Shortcuts Parity:** Added native Spotlight & Shortcuts actions for **Pick Color**, **Pixel Ruler**, **Scan QR / Barcode**, and **Combine Screenshots**.]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/framelight-updates/main/Framelight-1.8.0-14.dmg" length="6841694" type="application/octet-stream" sparkle:edSignature="wWgVbo8aUTb17s+NhNlCXhCXRiyxAFQZueVq2MmQ9AFjB7ZR36ncvulonYj7u87CbCOy+dLDF6khq4Ikr5jSDQ=="/>
+        </item>
+        <item>
             <title>1.7.0</title>
             <pubDate>Sat, 28 Nov 2026 09:29:34 -0500</pubDate>
             <sparkle:version>13</sparkle:version>
