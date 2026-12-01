@@ -3,6 +3,16 @@
     <channel>
         <title>Framelight</title>
         <item>
+            <title>1.14.1</title>
+            <pubDate>Tue, 01 Dec 2026 16:43:34 -0500</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>1.14.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- Live tracking detects whole people on each sampled frame and uses clothing appearance and motion to recover their labels after brief crossings. Uncertain matches stay hidden.
+- Object boxes can recover from short interruptions by matching their earlier appearance near the last known position.]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/framelight-updates/main/Framelight-1.14.1-25.dmg" length="7801126" type="application/octet-stream" sparkle:edSignature="OtVguaR5+3TQHU/y3nropNGvUMO8vVgzTDLfJQCOB/T7jBKDHGtlJkxSWPJ14Oz7rq5qis6RZltx3yiKuSFODg=="/>
+        </item>
+        <item>
             <title>1.14.0</title>
             <pubDate>Tue, 01 Dec 2026 16:29:08 -0500</pubDate>
             <sparkle:version>24</sparkle:version>
