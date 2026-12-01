@@ -3,6 +3,18 @@
     <channel>
         <title>Framelight</title>
         <item>
+            <title>1.10.1</title>
+            <pubDate>Tue, 01 Dec 2026 13:53:09 -0500</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.10.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- Repair joins in vertical and horizontal scrolling captures.
+- Use a magnifier to place arrow endpoints and resize blackout annotations. Arrow keys move the selected endpoint one image pixel.
+- Export to a file-size limit and inspect the encoded image at 100% before saving.
+- Reopen an image project at the last annotation or a Studio project at the saved playhead and timeline zoom.]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/framelight-updates/main/Framelight-1.10.1-18.dmg" length="7263993" type="application/octet-stream" sparkle:edSignature="IGIcbgjE8Z1Jp4LJl/dCCflWbfL0zXwjcUM3HN8fhQVSSEiHF8xxqzDQtJ2toTC8WCAMi/RN4USJgzFMxAeUBg=="/>
+        </item>
+        <item>
             <title>1.10.0</title>
             <pubDate>Tue, 01 Dec 2026 13:39:32 -0500</pubDate>
             <sparkle:version>17</sparkle:version>
