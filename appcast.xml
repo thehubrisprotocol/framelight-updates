@@ -3,6 +3,23 @@
     <channel>
         <title>Framelight</title>
         <item>
+            <title>1.10.0</title>
+            <pubDate>Tue, 01 Dec 2026 13:39:32 -0500</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- **Retake in Place** from Annotate’s More menu. Hold the replacement preview to compare it with the original before accepting. The replacement keeps the annotations and supports Undo.
+- **Private Capture** from the menu bar sends an area directly to Review & Share. The original bypasses History, Recent Captures, and automatic after-capture actions.
+- **History** outlines matching screenshot text and opens the match in Annotate. Undo restores a deleted capture or batch, including tags and favorites, for twelve seconds.
+- **Quick Access, History, and Annotate** confirm successful copy or upload actions on controls that stay open.
+- **Before / After** supports dragging the divider, nudging it with the arrow keys, and double-clicking to reset it.
+- **Studio presets** preview backgrounds, camera looks, and cursor styles on hover while paused. Clicking commits an undoable edit.
+- **Recording markers** can be dropped with ⇧⌥⌘M during recording. In Studio’s timeline More menu, jump to markers, rename them, and select which become chapters on the share page.
+- **Annotate This Frame** in the timeline More menu opens the original frame or full-resolution Studio composition at the playhead.
+- **Create Step-by-Step Guide** turns logged clicks in retained footage into numbered screenshots and editable captions. Merge or remove steps, then export Markdown and PNGs together.]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/framelight-updates/main/Framelight-1.10.0-17.dmg" length="7186064" type="application/octet-stream" sparkle:edSignature="9b92pFfuZA1Nh1YiZ5bhTbJYd5Y1yZD77LbHLPOh7rFKLwarzW/sS6xnYRvSKZ7Sz1fgw/cBsxuTYO25akI9Dg=="/>
+        </item>
+        <item>
             <title>1.9.0</title>
             <pubDate>Tue, 01 Dec 2026 13:28:17 -0500</pubDate>
             <sparkle:version>16</sparkle:version>
