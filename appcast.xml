@@ -3,6 +3,17 @@
     <channel>
         <title>Framelight</title>
         <item>
+            <title>1.13.0</title>
+            <pubDate>Tue, 01 Dec 2026 15:06:25 -0500</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- During a recording, choose Live Visual Analysis to outline visible text on your Mac. Numbered tags and lines point to the detected regions, and a badge shows how old the analyzed frame is.
+- Choose Gemini, Claude Code, or Codex for visual labels and enter a focus such as “playback controls.” Analysis starts five seconds behind and updates as replies arrive.
+- Choose Ask About the Last 30 Seconds to ask about a recent moment while recording continues. Include a transcript when system audio or microphone audio is available.]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/framelight-updates/main/Framelight-1.13.0-22.dmg" length="7755371" type="application/octet-stream" sparkle:edSignature="rJ3raQkUarmSR8Gt9JShywlIWiUFpTzxAQoXhAW8VWzCiL6OuOPYSXe4w75AVw0dmPd8uXFLIMTe/DvCvpuRAA=="/>
+        </item>
+        <item>
             <title>1.12.0</title>
             <pubDate>Tue, 01 Dec 2026 14:54:43 -0500</pubDate>
             <sparkle:version>21</sparkle:version>
