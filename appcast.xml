@@ -3,6 +3,16 @@
     <channel>
         <title>Framelight</title>
         <item>
+            <title>1.15.0</title>
+            <pubDate>Wed, 02 Dec 2026 18:41:23 -0500</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>1.15.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[- Drag images and recordings into Capture History, drag copies out, and drop captures onto tags.
+- Inspect file properties, copy recognized text, and browse visually similar captures.]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thehubrisprotocol/framelight-updates/main/Framelight-1.15.0-26.dmg" length="7939598" type="application/octet-stream" sparkle:edSignature="IDgmyucm9GUccNLvM28DVVMHxbc01RFc6OnGNm/+YozqYF5LZgMH3xl+1cgw+PYKSzadJJimfc1BQMo9zCS1AQ=="/>
+        </item>
+        <item>
             <title>1.14.1</title>
             <pubDate>Tue, 01 Dec 2026 16:43:34 -0500</pubDate>
             <sparkle:version>25</sparkle:version>
